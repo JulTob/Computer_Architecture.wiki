@@ -1,1 +1,1 @@
-# Notes for RISC-VIP
+# Notes for Computer Architecture
