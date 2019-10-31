@@ -84,3 +84,14 @@ n = Execution_Time_B / Execution_Time_A
 # n = 1.5
 print(" So A is ", n, " times faster than B")
 ```
+```python
+Execution_Time = CPU_Time + Elapsed_Time
+CPU_Time = CPU_Clock_Cycles * Clock_Cycle_Time 
+CPU_Time = CPU_Clock_Cycles / Clock_Rate
+CPU_Clock_Cycles = Instruction_Count * Cycles_Per_Instruction
+CPU_Time = Instruction_Count * Cycles_Per_Instruction * Clock_Cycle_Time
+CPU_Time = Instruction_Count * Cycles_Per_Instruction / Clock_Rate
+CPU_Time = ( Instructions / Program) * (Clock_Cycles / Instruction) * (Seconds / Clock_Cycle)
+
+```
+
