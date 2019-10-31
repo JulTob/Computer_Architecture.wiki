@@ -43,6 +43,9 @@ Storage devices
 Network adapters 
 > For communicating with other computers
 
-
+#  Processor (CPU)
 ## ALU ╲_╱  ⍄  ⌲
 ### `Unidad Aritmético Lógica `
+
+
+# Memory
