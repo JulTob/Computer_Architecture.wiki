@@ -1,5 +1,6 @@
 # Notes for Computer Architecture
 
+
 # Functions of a computer
 * Data processing
 * Data storage
@@ -58,4 +59,6 @@ Network adapters
 
 
 ***
+
+
 
