@@ -1,5 +1,11 @@
 # Notes for Computer Architecture
 
+# Functions of a computer
+* Data processing
+* Data storage
+* Data movement
+* Control
+
 # Classes of Computers 
 * Personal computers 
 * Server computers 
