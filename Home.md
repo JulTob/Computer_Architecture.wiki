@@ -50,8 +50,8 @@ Storage devices
 Network adapters 
 > For communicating with other computers
 
-#  Processor (CPU)
-## ALU ╲_╱  ⍄  ⌲
+#  Processor (CPU) ≫
+## ALU > 
 ### `Unidad Aritmético Lógica `
 
 
